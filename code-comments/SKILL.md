@@ -199,8 +199,8 @@ Before finishing the diff, check:
   present code, or the task was a comment cleanup (§4).
 - [ ] What the diff changes, and why, is stated in the commit message, not in
   the code (1.2).
-- [ ] **serre-style check.** Every added or changed comment passes the
-  serre-style checklist (serre-style 9.3) and is a self-contained statement
+- [ ] **serre-style check.** Every added or changed comment has been revised
+  as serre-style §9 prescribes and is a self-contained statement
   about the code it describes (serre-style 3.4, 3.5).
 
 ---

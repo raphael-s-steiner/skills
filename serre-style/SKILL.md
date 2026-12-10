@@ -16,6 +16,10 @@ understand the text: a mathematician, a maintainer, a user, an agent.
 below follows from it. If, in a concrete case, a rule makes the text harder for
 the intended reader, drop the rule.
 
+**Use.** Reading the rules does not make a text follow them; checking the text
+against them does. Write a draft with the rules in mind, then revise it as §9 prescribes.
+§10 gives the procedure.
+
 ---
 
 ## 1. Economy
@@ -194,43 +198,75 @@ top. It must work when copied.
 
 ## 9. Revision
 
-**9.1** Reread as the reader, not as the writer, preferably after some time has
-passed.
+**9.1** Reread as the reader: someone who knows only what the text says and
+what the reader is assumed to know. Do not fill a gap with what you meant.
 
-**9.2** Cutting is the main act of revision. If unsure whether a sentence is
+**9.2** Revise one rule at a time. Take a rule of §1–§8, go through the whole
+text looking only for violations of that rule, and fix each one where it
+occurs. Then take the next rule.
+
+**9.3** Take the sections in order of consequence: §2, §3, and §7, whose
+violations make a text wrong; then §4, §5, §6, and §8, whose violations make it
+hard to follow; then §1, whose violations make it long. After §1, check 1.4 and
+5.2 again: cutting can remove a needed step or break a reference.
+
+**9.4** Check each rule against the text, not against your memory of it. Where
+a rule lists words (1.1, 2.4, 4.5, 5.2, 6.2), search the text for each word.
+Where a rule concerns a kind of element (statements, names, pronouns, claims,
+steps of an argument), go through every element of that kind. A rule declared
+satisfied without looking at the text has not been checked.
+
+**9.5** Skip a rule only if the text contains nothing it applies to: 4.6 in a
+text without formulas, 8.3 in a text that documents nothing runnable. Decide
+from the text, not from its kind; a short reply can still contain a claim
+(§7) or a pronoun (2.5).
+
+**9.6** Cutting is the main act of revision. If unsure whether a sentence is
 needed, delete it and reread; restore it only if something is missing.
 
-**9.3** Checklist:
-- Is every word needed? (1.1)
-- Does every statement have one meaning? (2.1–2.5)
-- Is every symbol and name defined before use, and used consistently? (4.1, 4.2)
-- Is every hypothesis in the statement, and is each one used? (3.1, 3.2)
-- Is every reference precise, and still correct after the last edit? (5.2)
-- Is every "clearly" justified? (6.2)
-- Is the status of every claim marked? (7.1)
-- Can each unit be read knowing only what precedes it? (5.5)
+**9.7** If the rules of §2, §3, and §7 find nothing in a draft of several
+paragraphs, they have probably not been checked against the text. Check them
+again.
+
+**9.8** Revise every text, however short. A long text may be revised one
+section at a time, each section against every rule.
+
+**9.9** Before delivering, confirm:
+- every rule of §1–§8 has been checked against the text, or skipped under 9.5;
+- the sections were taken in the order of 9.3;
+- each violation found has been fixed in the text, not only noted;
+- 1.4 and 5.2 hold after the last edit.
 
 ---
 
-## Applying this skill
+## 10. Applying this skill
 
-**When writing.** Draft for the intended reader, then revise with the checklist
-(9.3). Write the statement (theorem, signature, docstring, section summary)
-before the proof or body.
+**10.1** The rules apply to every text written while this skill is in use:
+replies to the user, prompts and briefs for other agents, commit messages,
+code, comments, and documents.
 
-**When reviewing someone's text.** Cite the rule and give the rewrite, not only
-the complaint:
+**10.2** *When writing.*
+1. Name the reader and what the reader needs from the text, in one sentence,
+   for yourself. For a brief to an agent: what the agent already knows, and
+   what it must return.
+2. Write the statement first: the theorem, the signature and docstring, the
+   section summary, or the answer.
+3. Draft the rest.
+4. Revise the draft as §9 prescribes.
+5. Deliver the revised text. Do not describe the revision to the reader.
+
+**10.3** *When reviewing someone's text.* Check the text as §9 prescribes and
+report each fault with the rule and the rewrite, not only the complaint:
 
 > (2.4) "handles empty input" → "returns `[]` if `items` is empty".
 
-Order the findings by consequence: violations of precision (§2), hypotheses
-(§3), and honesty (§7) make a text *wrong* and come first; structure (§4, §5)
-next; economy (§1) last.
+Order the findings as the sections are ordered in 9.3.
 
-**Existing conventions win.** A journal's style, a project's style guide, or a
-language's idioms take precedence over these rules where they conflict.
+**10.4** *Existing conventions win.* A journal's style, a project's style
+guide, or a language's idioms take precedence over these rules where they
+conflict.
 
-**Examples.** `references/examples.md` contains before/after pairs for
+**10.5** *Examples.* `references/examples.md` contains before/after pairs for
 mathematics, code, and documentation, each tagged with the rules it
 illustrates. Read it when the user wants a rewrite or when a rule's application
 is unclear.
